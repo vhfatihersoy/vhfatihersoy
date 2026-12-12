@@ -1,4 +1,4 @@
-![Gün doğumunda tarlalara ve merada otlayan ineklere bakan bir verandada bilgisayar ve bir bardak çay](./tarla-ve-kod.png)
+![Gün doğumunda tarlalara ve merada otlayan ineklere bakan bir verandada bilgisayar ve bir bardak çay](./tarla-ve-kod.webp)
 
 ## Merhaba, ben Fatih 👋
 
